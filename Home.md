@@ -23,9 +23,9 @@ The following are the resources available for inxi support, help, documentation,
 If you have edits or changes for the smxi.org inxi documentation, you can file an issue here. The pages are in git here for your convenience, but please do not put those live anywhere else or google gets confused about which are the real versions. And please don't turn them into wiki pages elsewhere, people tend to do that once, then it gets stagnant and stale, but google doesn't know which is the real version, so please stick to the real documentation always.
 
 ## inxi debugging data requests
-If you file a bug report, or issue, you will probably be asked to upload (inxi does this automatically when you run the following command: 
+If you file a bug report, or issue, you will probably be asked to create and upload the inxi data debugger gz file. inxi uploads it automatically when you run the following command: 
 inxi -xx@ 14 
 the -xx part of it uplooads it, the -@ 14 part creates the actual debugging file.
 
-You are probably unlikely to get support in any real way if you are asked to provide this debugger data and don't do it, because the support time is cut by between 10 and 100 times on our end when the debugger data is available, so if you won't provide it, we probably won't help you. 
+You are probably unlikely to get support in any real way if you are asked to provide this debugger data and don't do it, because the support time is cut by between 10 and 100 times on our end when the full debugger data is available, so if you won't provide it, we probably won't help you. 
 
