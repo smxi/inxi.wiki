@@ -5,7 +5,7 @@ Because it took way too long to move the googlecode wiki HTML into cleaned up re
 
 The following are the resources available for inxi support, help, documentation, etc.
 
-* [smxi.org inxi documentation](http://smxi.org/docs/inxi.htm) - inxi has a lot of stuff going on it, documentation helps.
+* [smxi.org inxi documentation](http://smxi.org/docs/inxi.htm) - inxi has a lot of stuff going on in it, documentation helps.
 * [inxi installation instructions](http://smxi.org/docs/inxi-installation.htm) - various install options for inxi. Most distributions have inxi packages, but not all of them update it routinely. 
 * [inxi options](http://smxi.org/docs/inxi-options.htm) - explanation of the inxi options. This will usually be fairly up to date because it's quite simple to get an html version of the real options.
 * [inxi man page](http://smxi.org/docs/inxi-man.htm) - html version of the inxi man page. Note that this will generally lag behind the real man page because it's messy transforming the man page to html.
