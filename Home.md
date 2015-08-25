@@ -8,7 +8,7 @@ The following are the resources available for inxi support, help, documentation,
 * [smxi.org inxi documentation](http://smxi.org/docs/inxi.htm) - inxi has a lot of stuff going on it, documentation helps.
 * [inxi installation instructions](http://smxi.org/docs/inxi-installation.htm) - various install options for inxi. Most distributions have inxi packages, but not all of them update it routinely. 
 * [inxi options](http://smxi.org/docs/inxi-options.htm) - explanation of the inxi options. This will usually be fairly up to date because it's quite simple to get an html version of the real options.
-* [inxi man page](http://smxi.org/docs/inxi-options.htm) - html version of the inxi man page. Note that this will generally lag behind the real man page because it's messy transforming the man page to html.
+* [inxi man page](http://smxi.org/docs/inxi-man.htm) - html version of the inxi man page. Note that this will generally lag behind the real man page because it's messy transforming the man page to html.
 * [inxi support forums](http://techpatterns.com/forums/forum-33.html) - post actual discussion type issues here, or use the issues tracker here, makes no difference, except the forum will be way more sticky and visible over time.
 * [inxi issue tracker](https://github.com/smxi/inxi/issues) - use the github issue tracker/bug reporter to report issues/bugs.
 * inxi IRC support: irc.oftc.net channel #smxi - sometimes IRC support is faster or more efficient.
