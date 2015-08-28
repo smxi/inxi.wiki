@@ -1,5 +1,5 @@
 # inxi wiki
-The primary documentation for the inxi project has been moved to a permanent stable home: [smxi.org](http://smxi.org/docs/inxi.htm)
+The primary documentation for the inxi project has been moved to a permanent stable home: [smxi.org/docs/](http://smxi.org/docs/inxi.htm)
 
 Because it took way too long to move the googlecode wiki HTML into cleaned up real HTML, and because wiki logic generally is just weak and kind of pathetic in terms of standard web development concepts, I'm not going to support any wiki data beyond this single page, so please do not try to create a standard wiki here.
 
