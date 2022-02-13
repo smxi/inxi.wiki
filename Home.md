@@ -7,8 +7,8 @@ The following are the resources available for inxi support, help, documentation,
 * Donate to the project, with either a single or a recurring donation. You can donate using [Paypal](https://www.paypal.com/donate?hosted_button_id=77DQVM6A4L5E2) or [Open Collective](https://opencollective.com/inxi) - Any amount is always welcome, and appreciated.
 * [smxi.org inxi documentation](http://smxi.org/docs/inxi.htm) - inxi has a lot of stuff going on in it, documentation helps.
 * [inxi installation instructions](http://smxi.org/docs/inxi-installation.htm) - various install options for inxi. Most distributions have inxi packages, but not all of them update it routinely. 
-* [inxi options](http://smxi.org/docs/inxi-options.htm) - explanation of the inxi options. This will usually be fairly up to date because it's quite simple to get an html version of the real options.
-* [inxi man page](http://smxi.org/docs/inxi-man.htm) - html version of the inxi man page. Note that this will generally lag behind the real man page because it's messy transforming the man page to html.
+* [inxi options](http://smxi.org/docs/inxi-options.htm) - explanation of the inxi options. This is updated every new master branch release.
+* [inxi man page](http://smxi.org/docs/inxi-man.htm) - html version of the inxi man page. This is updated every new master branch release.
 * [inxi core mission](https://smxi.org/docs/inxi-core-mission.htm) - useful for potential contributors who might not understand why things in inxi are done the way they are. Covers support for Legacy OS/Hardware, optimizations, and primary philosophy.
 * [inxi support forums](http://techpatterns.com/forums/forum-33.html) - post actual discussion type issues here, or use the issues tracker here, makes no difference, except the forum will be way more sticky and visible over time.
 * [inxi issue tracker](https://github.com/smxi/inxi/issues) - use the github issue tracker/bug reporter to report issues/bugs.
