@@ -4,7 +4,7 @@ The primary documentation for the inxi project has been moved to a permanent sta
 Because it took way too long to move the googlecode wiki HTML into cleaned up real HTML, and because wiki logic generally is just weak and kind of pathetic in terms of standard web development concepts, I'm not going to support any wiki data beyond this single page, so please do not try to create a standard wiki here.
 
 The following are the resources available for inxi support, help, documentation, etc.
-* Donate to the project, with either a single or a recurring donation. You can donate using [Paypal](https://www.paypal.com/donate?hosted_button_id=77DQVM6A4L5E2) or [Open Collective](https://opencollective.com/inxi) - Any amount is always welcome, and appreciated.
+* Donate to the project, with either a single or a recurring donation. You can donate using [Paypal](https://www.paypal.com/donate?hosted_button_id=77DQVM6A4L5E2)  - Any amount is always welcome, and appreciated.
 * [smxi.org inxi documentation](http://smxi.org/docs/inxi.htm) - inxi has a lot of stuff going on in it, documentation helps.
 * [inxi installation instructions](http://smxi.org/docs/inxi-installation.htm) - various install options for inxi. Most distributions have inxi packages, but not all of them update it routinely. 
 * [inxi options](http://smxi.org/docs/inxi-options.htm) - explanation of the inxi options. This is updated every new master branch release.
